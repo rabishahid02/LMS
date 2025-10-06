@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Courses - E-Learning</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">E-Learn</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="categories.html">Categories</a></li>
+      <li><a href="mylearning.html">My Learning</a></li>
+      <li><a href="wishlist.html">Wishlist</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Courses Section -->
+  <section class="courses" id="courses">
+    <h2>Popular Courses</h2>
+    <div class="course-grid" id="courseGrid">
+      <!-- Courses loaded via JS -->
+    </div>
+  </section>
+  <div class="course-card">
+  <div class="course-video">
+    <iframe 
+      src="https://www.youtube.com/embed/VIDEO_ID" 
+      title="Course Video" 
+      frameborder="0" 
+      allowfullscreen
+      loading="lazy"
+    ></iframe>
+  </div>
+  <h3 class="course-title">Course Title</h3>
+  <p class="course-description">Short description about the course content and objectives.</p>
+  <div class="course-about">
+    <strong>About this course:</strong>
+    <p>More detailed info or instructor bio can go here.</p>
+  </div>
+</div>
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo" aria-label="Site footer">
+    <div class="footer-container">
+      <div class="footer-logo" aria-label="E-Learn Logo">E-Learn</div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="mylearning.html">My Learning</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-copy">
+        &copy; 2024 E-Learn. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

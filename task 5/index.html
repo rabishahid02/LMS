@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home - E-Learning</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="logo" aria-label="E-Learn Logo">E-Learn</div>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-label="Hero section with course search">
+      <div class="hero-content">
+        <h1>Find the Best Courses Online</h1>
+        <input 
+          type="text" 
+          placeholder="Search for categories..." 
+          id="searchBar" 
+          aria-autocomplete="list" 
+          aria-controls="searchSuggestions" 
+          aria-haspopup="listbox"
+          aria-expanded="false"
+          autocomplete="off"
+          role="combobox"
+        />
+        <ul id="searchSuggestions" role="listbox" class="search-suggestions" aria-label="Search suggestions"></ul>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo" aria-label="Site footer">
+      <div class="footer-container">
+        <div class="footer-logo" aria-label="E-Learn Logo">E-Learn</div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="mylearning.html">My Learning</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-copy">
+          &copy; 2024 E-Learn. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
